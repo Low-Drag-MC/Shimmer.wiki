@@ -33,7 +33,7 @@ There is a `shimmer.json` file under the `./config` folder:
 ```
 You can use it to add blocks that emit colored light, light color, and light radius. Isn't that easy?
 
-**NOTE: Very not recommended add lights for blocks (e.g. grass block) / fluids (e.g. water, lava) generated in large numbers in the world. **
+**NOTE:** Very not recommended add lights for blocks (e.g. grass block) / fluids (e.g. water, lava) generated in large numbers in the world.
 Because in order to ensure good performance on any graphics card, we limited the lights count to 2048, and any lights more that that will not be rendered.
 
 ***
