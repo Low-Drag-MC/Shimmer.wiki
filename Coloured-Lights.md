@@ -2,6 +2,8 @@
 
 _Do you wanna a coloured light, want smooth lighting, render thousands of lights with good performance? Add your own point lights!_
 
+***
+
 ### **How to use**
 
 For non-modders, you can add lighting to your blocks via configuration files. All lights will be compiled in the chunk info while such blocks compiled.
@@ -22,4 +24,56 @@ There is a `shimmer.json` file under the `./config` folder:
 ```
 You can use it to add blocks that emit colored light, light color, and light radius. Isn't that easy?
 
-Java Addon:
+***
+### **Java Addon:**
+When you need more adcanced lights, for example: you want different blockstates to emit different light, or you want to add moving light such as add a light for an entity, etc. You can do this through the Java API.
+
+**BlockState Predicate**:
+
+see `LightManager.INSTANCE.registerBlockLight(Block block, Function<BlockState, ColorPointLight.Template> supplier)`
+
+```java
+@SubscribeEvent
+public void clientSetup(FMLClientSetupEvent e) {
+    e.enqueueWork(()->{
+       /**
+       * register colored light for a block.
+       * @param block block
+       * @param supplier light supplier from a BlockState
+       */
+        LightManager.INSTANCE.registerBlockLight(CAMPFIRE_BLOCK.get(), state -> {
+            if (state.getValue(CampfireBlock.LIT)) {
+                ColoredFireBlock.FireColor color = state.getValue(FIRE_COLOR);
+                return new ColorPointLight.Template(color.radius, color.colorVale);
+            }
+            return null;
+        });
+        LightManager.INSTANCE.registerBlockLight(Blocks.SOUL_LANTERN, state -> new ColorPointLight.Template(8, 0xff74F1F5));
+    });
+}
+```
+
+
+
+**Create a Light Source:**
+
+A more flexible approach is to create a light source and manage and maintain it yourself. You could modify its coloured, radius, position, and lifescycle at any time.
+
+`LightManager.INSTANCE.addLight`
+
+```java
+/**
+ * Create and add a new PointLight. Have to maintain instances yourself.
+ * @param pos position
+ * @param color colored
+ * @param radius radius
+ * @return instance created. null -- if no more available space.
+ */
+
+@Nullable
+public ColorPointLight addLight(Vector3f pos, int color, float radius);
+```
+
+When you modify light's attributes, you have to call `ColorPointLight.update()` to update it. Call ``ColorPointLight.remove()` to remove a light source.
+
+**Note: Modder should always manage their lights carefully. Make sure to remove useless lights!!!!**
