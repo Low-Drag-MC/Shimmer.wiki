@@ -25,7 +25,7 @@ There is a `shimmer.json` file under the `./config` folder:
 You can use it to add blocks that emit colored light, light color, and light radius. Isn't that easy?
 
 ***
-### **Java Addon:**
+### **Java Addon**
 When you need more adcanced lights, for example: you want different blockstates to emit different light, or you want to add moving light such as add a light for an entity, etc. You can do this through the Java API.
 
 **BlockState Predicate**:
