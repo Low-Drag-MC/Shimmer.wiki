@@ -1,4 +1,5 @@
 ![Bloom](https://user-images.githubusercontent.com/18493855/170466927-e029d94b-5910-43e2-8cdd-ce4e1787554a.png)
+![Lava](https://user-images.githubusercontent.com/18493855/170652323-82c29c51-9769-4685-91f9-4f3d534b56f1.png)
 
 Shimmer provides some bloom effects based on the post-processing framework.
 You could add your models with bloom effect.
@@ -14,6 +15,10 @@ There is a `shimmer.json` file under the `./config` folder:
   "CustomLayer": [
     {
       "block": "minecraft:redstone_wire",
+      "layers": ["bloom"]
+    },
+    {
+      "fluid": "minecraft:lava",
       "layers": ["bloom"]
     }
   ]
