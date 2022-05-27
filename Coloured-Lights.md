@@ -1,4 +1,5 @@
 ![Coloured lights](https://user-images.githubusercontent.com/18493855/170466919-65ca5b39-7397-45f9-99ed-c9a8d72cec70.png)
+![water](https://user-images.githubusercontent.com/18493855/170658308-586e8e31-454a-457e-9347-a6dc1b6e8f7d.png)
 
 _Do you wanna a coloured light, want smooth lighting, render thousands of lights with good performance? Add your own point lights!_
 
@@ -18,11 +19,22 @@ There is a `shimmer.json` file under the `./config` folder:
       "b": 200,
       "a": 255,
       "radius": 7
+    },
+    {
+      "fluid": "minecraft:water",
+      "r": 30,
+      "g": 30,
+      "b": 255,
+      "a": 255,
+      "radius": 7
     }
   ]
 }
 ```
 You can use it to add blocks that emit colored light, light color, and light radius. Isn't that easy?
+
+**NOTE: Very not recommended add lights for blocks (e.g. grass block) / fluids (e.g. water, lava) generated in large numbers in the world. **
+Because in order to ensure good performance on any graphics card, we limited the lights count to 2048, and any lights more that that will not be rendered.
 
 ***
 ### **Java Addon**
