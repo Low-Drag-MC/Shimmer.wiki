@@ -8,50 +8,52 @@ You could add your models with bloom effect.
 
 ### **How to use**
 
-For non-modders, you can make a block bloom via configuration file.
-There is a `shimmer.json` file under the `./config` folder:
+For non-modders, you can add resourcepacks to make model bloom.
+There are two ways to add bloom for a model:
+
+1. Add `xxx.png.mcmeta` [meta files](https://minecraft.fandom.com/wiki/Resource_Pack) for bloom textures. It will let all models which use this textures will have the bloom effect.
 ```json
 {
-  "CustomLayer": [
-    {
-      "block": "minecraft:redstone_wire",
-      "layers": ["bloom"]
-    },
-    {
-      "fluid": "minecraft:lava",
-      "layers": ["bloom"]
+    "shimmer": {
+        "bloom": true
     }
-  ]
 }
 ```
-Then, you will see the same bloom effect as shown above.
 
-However, it will make the whole block glows. That's obviously not what you want, you just want one part of the model to glow.
-You need to make a `MultiLayerModel` ([forge magic model](https://twitter.com/mcjty/status/1008388363336994816?lang=en)) to do it. You should add the bloom part to the `bloom` layer. For example:
+2. Set texture's [tintindex](https://minecraft.fandom.com/wiki/Model) smaller than -100 (exclusive). This quad in the model with the bloom effect.
 ```json
 {
-  "parent": "minecraft:block/block",
-  "loader": "forge:multi-layer",
-  "layers": {
-    "cutout": {
-      "parent": "shimmerfire:block/template_campfire"
+    "ambientocclusion": false,
+    "textures": {
+        "particle": "block/redstone_dust_dot",
+        "line": "block/redstone_dust_dot",
+        "overlay": "block/redstone_dust_overlay"
     },
-    "bloom": {
-      "parent": "shimmerfire:block/template_campfire_fire",
-      "textures": {
-        "fire": "shimmerfire:blocks/campfire/campfire_fire_cyan"
-      }
-    }
-  }
+    "elements": [
+        {   "from": [ 0, 0.25, 0 ],
+            "to": [ 16, 0.25, 16 ],
+            "shade": false,
+            "faces": {
+                "up": { "uv": [ 0, 0, 16, 16 ], "texture": "#line", "tintindex": -101 },
+                "down": { "uv": [ 0, 16, 16, 0 ], "texture": "#line", "tintindex": -101 }
+            }
+        },
+        {   "from": [ 0, 0.25, 0 ],
+            "to": [ 16, 0.25, 16 ],
+            "shade": false,
+            "faces": {
+                "up": { "uv": [ 0, 0, 16, 16 ], "texture": "#overlay" },
+                "down": { "uv": [ 0, 16, 16, 0 ], "texture": "#overlay" }
+            }
+        }
+    ]
 }
 ```
 
 ***
 
 ### **Java**
-For blocks, any model rendered at the `bloom` Layer will have a Bloom effect.
-
-To get the `bloom` layer: `ShimmerRenderTypes.bloom()`
+For blocks, make your quad's tintIndex smaller than -100 or use the texturespirit with a shimmer mcmeta.
 
 You can do this when you need to add bloom effects to render `Entity`, `BlockEntityRenderer`, and `Particle`:
 ```java
