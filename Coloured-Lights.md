@@ -7,7 +7,7 @@ _Do you wanna a coloured light, want smooth lighting, render thousands of lights
 
 ### **How to use**
 
-For non-modders, you can add lighting to your blocks via configuration files. All lights will be compiled in the chunk info while such blocks compiled.
+For non-modders, you can add lighting to your blocks via configuration files. All lights will be compiled in the chunk info while such blocks placed.
 There is a `shimmer.json` file under the `./config` folder:
 ```json
 {
