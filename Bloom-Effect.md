@@ -9,9 +9,23 @@ You could add your models with bloom effect.
 ### **How to use**
 
 For non-modders, you can add resourcepacks to make model bloom.
-There are two ways to add bloom for a model:
+There are three ways to add bloom for a model:
 
-1. Add `xxx.png.mcmeta` [meta files](https://minecraft.fandom.com/wiki/Resource_Pack) for bloom textures. It will let all models which use this textures will have the bloom effect.
+1. Add bloom effects for specific blocks and fluids directly in the `config/shimmer.json`.
+```json
+{
+    "BloomBlock": [
+        {
+          "fluid": "minecraft:lava"
+        },
+        {
+          "block": "minecraft:glowstone"
+        }
+    ]
+}
+```
+
+2. Add `xxx.png.mcmeta` [meta files](https://minecraft.fandom.com/wiki/Resource_Pack) for bloom textures. It will let all models which use this textures will have the bloom effect.
 ```json
 {
     "shimmer": {
@@ -20,7 +34,7 @@ There are two ways to add bloom for a model:
 }
 ```
 
-2. Set texture's [tintindex](https://minecraft.fandom.com/wiki/Model) smaller than -100 (exclusive). This quad in the model with the bloom effect.
+3. Set texture's [tintindex](https://minecraft.fandom.com/wiki/Model) smaller than -100 (exclusive). This quad in the model with the bloom effect.
 ```json
 {
     "ambientocclusion": false,
