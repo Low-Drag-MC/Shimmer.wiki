@@ -21,6 +21,17 @@ There is a `shimmer.json` file under the `./config` folder:
       "radius": 7
     },
     {
+      "block": "minecraft:redstone_lamp",
+      "state": {
+        "lit": true
+      },
+      "r": 255,
+      "g": 165,
+      "b": 13,
+      "a": 255,
+      "radius": 10
+    },
+    {
       "fluid": "minecraft:water",
       "r": 30,
       "g": 30,
