@@ -15,13 +15,22 @@ There are three ways to add bloom for a model:
 ```json
 {
     "BloomBlock": [
-        {
-          "fluid": "minecraft:lava"
-        },
-        {
-          "block": "minecraft:glowstone"
-        }
-    ]
+    {
+      "fluid": "minecraft:lava"
+    },
+    {
+      "block": "minecraft:glowstone"
+    },
+    {
+      "block": "minecraft:redstone_wire"
+    },
+    {
+      "block": "minecraft:redstone_lamp",
+      "state": {
+        "lit": true
+      }
+    }
+  ]
 }
 ```
 
