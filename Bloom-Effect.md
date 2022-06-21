@@ -83,11 +83,8 @@ You can do this when you need to add bloom effects to render `Entity`, `BlockEnt
 // a MultiBufferSource for entity or BlockEntityRenderer
 PoseStack finalStack = RenderUtils.copyPoseStack(pPoseStack); // we provide a way to copy the poststack
 PostProcessing.BLOOM_UNITY.postEntity(bufferSource -> { 
-    net.minecraftforge.client.ForgeHooksClient.setRenderType(ShimmerRenderTypes.bloom());
-    VertexConsumer consumer = bufferSource.getBuffer(ShimmerRenderTypes.bloom());
+    VertexConsumer consumer = bufferSource.getBuffer(RenderType.cutout());
     renderModel(consumer, finalStack, blockstate, level, blockpos, finalLight);
-    renderModel(consumer, finalStack, blockstate, level, blockpos, finalLight);
-    net.minecraftforge.client.ForgeHooksClient.setRenderType(null);
 });
 
 // for particle bloom effect
