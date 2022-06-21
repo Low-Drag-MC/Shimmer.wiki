@@ -81,11 +81,12 @@ For blocks, make your quad's tintIndex smaller than -100 or use the texturespiri
 You can do this when you need to add bloom effects to render `Entity`, `BlockEntityRenderer`, and `Particle`:
 ```java
 // a MultiBufferSource for entity or BlockEntityRenderer
+PoseStack finalStack = RenderUtils.copyPoseStack(pPoseStack); // we provide a way to copy the poststack
 PostProcessing.BLOOM_UNITY.postEntity(bufferSource -> { 
     net.minecraftforge.client.ForgeHooksClient.setRenderType(ShimmerRenderTypes.bloom());
     VertexConsumer consumer = bufferSource.getBuffer(ShimmerRenderTypes.bloom());
-    renderModel(consumer, finalStack1, blockstate, level, blockpos, finalLight);
-    renderModel(consumer, finalStack2, blockstate, level, blockpos, finalLight);
+    renderModel(consumer, finalStack, blockstate, level, blockpos, finalLight);
+    renderModel(consumer, finalStack, blockstate, level, blockpos, finalLight);
     net.minecraftforge.client.ForgeHooksClient.setRenderType(null);
 });
 
