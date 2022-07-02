@@ -54,7 +54,7 @@ When you need more advanced lights, for example: you want different blockstates 
 **BlockState Predicate**:
 
 see `LightManager.INSTANCE.registerBlockLight(Block block, BiFunction<BlockState, BlockPos, ColorPointLight.Template> supplier)`  
-the BlockPos parameter allows you to access data in BlockEntity via `Minecraft.getInstance().levl`  
+the BlockPos parameter allows you to access data in BlockEntity via `Minecraft.getInstance().level`  
 
 ```java
 @SubscribeEvent
