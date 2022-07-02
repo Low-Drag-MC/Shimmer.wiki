@@ -1,7 +1,7 @@
 ![Coloured lights](https://user-images.githubusercontent.com/18493855/170466919-65ca5b39-7397-45f9-99ed-c9a8d72cec70.png)
 ![water](https://user-images.githubusercontent.com/18493855/170658308-586e8e31-454a-457e-9347-a6dc1b6e8f7d.png)
 
-_Do you wanna a coloured light, want smooth lighting, render thousands of lights with good performance? Add your own point lights!_
+_Do you wannt a coloured light, want smooth lighting, render thousands of lights with good performance? Add your own point lights!_
 
 ***
 
@@ -49,11 +49,12 @@ Because in order to ensure good performance on any graphics card, we limited the
 
 ***
 ### **Java Addon**
-When you need more adcanced lights, for example: you want different blockstates to emit different light, or you want to add moving light such as add a light for an entity, etc. You can do this through the Java API.
+When you need more advanced lights, for example: you want different blockstates to emit different light, or you want to add moving light such as add a light for an entity, etc. You can do this through the Java API.
 
 **BlockState Predicate**:
 
-see `LightManager.INSTANCE.registerBlockLight(Block block, Function<BlockState, ColorPointLight.Template> supplier)`
+see `LightManager.INSTANCE.registerBlockLight(Block block, BiFunction<BlockState, BlockPos, ColorPointLight.Template> supplier)`  
+the BlockPos parameter allows you to access data in BlockEntity via `Minecraft.getInstance().levl`  
 
 ```java
 @SubscribeEvent
@@ -64,7 +65,7 @@ public void clientSetup(FMLClientSetupEvent e) {
        * @param block block
        * @param supplier light supplier from a BlockState
        */
-        LightManager.INSTANCE.registerBlockLight(CAMPFIRE_BLOCK.get(), state -> {
+        LightManager.INSTANCE.registerBlockLight(CAMPFIRE_BLOCK.get(), state, pos -> {
             if (state.getValue(CampfireBlock.LIT)) {
                 ColoredFireBlock.FireColor color = state.getValue(FIRE_COLOR);
                 return new ColorPointLight.Template(color.radius, color.colorVale);
