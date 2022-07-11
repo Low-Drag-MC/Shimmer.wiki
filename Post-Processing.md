@@ -40,4 +40,33 @@ static final PostProcessing NEW_EFFECT = PostProcessing.registerPost("new_effect
 ```
 
 ***
-### Create a new Effect
+### Expansions of the vanilla's post
+
+Input target of the specific fragment result: `shimmer:input`.
+Output target: `shimmer:output`
+
+Create a target with `Bi-Linear` texture sampling:
+```javascript
+"targets": [
+    {
+      "name": "target",
+      "bilinear": true,
+    },
+]
+```
+
+Create a target using a scalable size according to the Main Target, the size of the target will be (`scaleSize.width * MainWidth`, `scaleSize.height * MainHeight`):
+```javascript
+"targets": [
+    {
+      "name": "target",
+      "scaleSize": {
+        "width": 0.125,
+        "height": 0.125
+      }
+    },
+]
+```
+
+Here is an example for the built-in bloom effect:
+[Bloom Unreal](https://github.com/Low-Drag-MC/Shimmer/blob/main/Common/src/main/resources/assets/shimmer/shaders/post/bloom_unreal.json)
