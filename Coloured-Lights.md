@@ -30,16 +30,8 @@ There is a `shimmer.json` file under the `./config` folder:
       "b": 13,
       "a": 255,
       "radius": 10
-    },
-    {
-      "fluid": "minecraft:water",
-      "r": 30,
-      "g": 30,
-      "b": 255,
-      "a": 255,
-      "radius": 7
     }
-  ]
+  ],
 }
 ```
 You can use it to add blocks that emit colored light, light color, and light radius. Isn't that easy?
@@ -91,6 +83,7 @@ A more flexible approach is to create a light source and manage and maintain it 
  * @param pos position
  * @param color colored
  * @param radius radius
+ * @param uv whether the light will be limited by lightmap uv/light level or not
  * @return instance created. null -- if no more available space.
  */
 
@@ -98,6 +91,89 @@ A more flexible approach is to create a light source and manage and maintain it 
 public ColorPointLight addLight(Vector3f pos, int color, float radius);
 ```
 
-When you modify light's attributes, you have to call `ColorPointLight.update()` to update it. Call ``ColorPointLight.remove()` to remove a light source.
+When you modify light's attributes, you have to call `ColorPointLight.update()` to update it. Call ``ColorPointLight.remove()` to remove a light source.  
+There is still an field called `enable` in the return type `ColorPointLight` , no need to call `update` after change the field  
 
 **Note: Modder should always manage their lights carefully. Make sure to remove useless lights!!!!**
+
+***
+
+## item dynamic light held by players
+
+![player dynamic light](https://user-images.githubusercontent.com/26162862/179411226-d487f553-9b35-45b2-b7d8-ea909519016c.png)  
+
+### **How to use**
+
+For non-modders, you can add item dynamic light to your item via configuration files. .
+There is a `shimmer.json` file under the `./config` folder:
+```json
+{
+  "LightItem": [
+    {
+      "item_id" : "minecraft:torch",
+      "r": 255,
+      "g": 253,
+      "b": 85,
+      "a": 255,
+      "radius": 7
+    }
+  ]
+}
+```
+
+**NOTE:** the light is just a visual effect , no actual block light level.
+
+***
+### **Java Addon**
+When you need more advanced lights, for example: you want to make an item which has enable/disable state. etc. You can do this through the Java API.
+what's more , you can make your light radius effected by the stack count
+
+**BlockState Predicate**:
+
+see `LightManager.INSTANCE.registerBlockLight(Block block, BiFunction<BlockState, BlockPos, ColorPointLight.Template> supplier)`  
+the BlockPos parameter allows you to access data in BlockEntity via `Minecraft.getInstance().level`  
+
+```java
+@SubscribeEvent
+    public void clientSetup(FMLClientSetupEvent e) {
+        e.enqueueWork(() -> {
+            /**
+             * register dynamic light for items held by players.
+             * @param item the item used for register
+             * @param function supplier light supplier from an ItemStack
+             */
+            LightManager.INSTANCE.registerItemLight(Items.TORCH, (itemStack ->
+                    new ColorPointLight.Template(/*radius*/itemStack.getCount() / 10 + 6, DyeColor.YELLOW.getMaterialColor().col)
+            ));
+        });
+    }
+```
+
+
+
+**Create a Light Source:**
+
+A more flexible approach is to create a light source and manage and maintain it yourself. You could modify its colour, radius, position, enable ,and life cycle at any time.
+
+`LightManager.INSTANCE.addPlayerItemLight`
+
+```java
+/**
+ * @param pos position
+ * @param color color
+ * @param radius radius
+ * @param playerUUID the specified player's UUID
+ * @return instance created. null -- if no more available space. control enable/disable yourself
+ */
+
+@Nullable
+public ColorPointLight addPlayerItemLight(Vector3f pos, int color, float radius, UUID playerUUID);
+```
+
+Call ``ColorPointLight.remove()` to remove a light source.  
+There is an field called `enable` in the return type `ColorPointLight` , no need to call `update` after changing the field  
+The uv field is not apply to this situation
+
+**Note: Modder should always manage their lights carefully. Make sure to remove useless lights!!!!**
+
+***
