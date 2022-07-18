@@ -170,7 +170,7 @@ A more flexible approach is to create a light source and manage and maintain it 
 public ColorPointLight addPlayerItemLight(Vector3f pos, int color, float radius, UUID playerUUID);
 ```
 
-Call ``ColorPointLight.remove()` to remove a light source.  
+Call `ColorPointLight.remove()` to remove a light source.  
 There is an field called `enable` in the return type `ColorPointLight` , no need to call `update` after changing the field  
 The uv field is not apply to this situation
 
