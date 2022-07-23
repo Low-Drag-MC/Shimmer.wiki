@@ -2,6 +2,8 @@ Welcome to the Shimmer wiki!
 
 *Shimmer is a lib mod for custom coloured lights and post-processing effects.*
 
+All the effect will be disabled when optifine is installed , on forge , you can use [Rubidium](https://www.curseforge.com/minecraft/mc-mods/rubidium)  
+
 Maven
 
 ```gradle
