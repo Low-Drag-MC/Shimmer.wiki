@@ -9,12 +9,15 @@ You could add your models with bloom effect.
 ### **How to use**
 
 For non-modders, you can add resourcepacks to make model bloom.
-There are three ways to add bloom for a model:
+There are four ways to add bloom for a model:
 
 1. Add bloom effects for specific blocks and fluids directly in the `config/shimmer.json`.
 ```json
 {
-    "BloomBlock": [
+    "Bloom": [
+    {
+      "particle": "minecraft:flame"
+    },
     {
       "fluid": "minecraft:lava"
     },
@@ -70,6 +73,15 @@ There are three ways to add bloom for a model:
             }
         }
     ]
+}
+```
+
+4. Add the bloom effect for the specific particle via it's json file.
+```json
+{
+    "shimmer": {
+        "effect": "bloom_unreal"
+    }
 }
 ```
 
