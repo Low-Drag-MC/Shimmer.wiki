@@ -6,8 +6,7 @@ All the shimmer commands are under `/shimmer`
 
 enable/disable bloom effect  
 
-![Uploading bloom_switch.gif…]()  
-
+![bloom_switch](https://user-images.githubusercontent.com/26162862/180754362-aabf6101-b48d-4bfb-aa10-7c042b217410.gif)  
 
 ## colored_light true/false  
 
