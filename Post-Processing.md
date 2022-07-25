@@ -14,6 +14,15 @@ There seven buuilt-in effects. (v0.1.6)
 ***
 ### How to use
 
+Add effect for the specific **particle** via it's json file.
+```json
+{
+    "shimmer": {
+        "effect": "bloom_unreal"
+    }
+}
+```
+
 ```java
 PostProcessing effect = PostProcessint.getPost("bloom_unreal");
 
