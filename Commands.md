@@ -13,3 +13,7 @@ enable/disable bloom effect
 enable/disable colored light  
 
 ![colored_light_switch](https://user-images.githubusercontent.com/26162862/180754022-dc8b3e54-b89f-4b79-9ddd-a2ff68c1b15f.gif)  
+
+## auxiliary_screen
+
+see [Auxiliary Screen Page](https://github.com/Low-Drag-MC/Shimmer/wiki/Auxiliary-Screen)
