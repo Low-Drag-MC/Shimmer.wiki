@@ -4,11 +4,11 @@ the convenient screen for fast-making shimmer's configuration files
 
 ***
 
-##
+##Notice
 
-Notice! this screen is just for convenient, all the stuffs will be cleared
-you need to add the exported for places where shimmer can read
-for example, in the shimmer folder inside the config folder
+this screen is just for convenience, all the stuff will be cleared  
+you need to add the exported for places where shimmer can read  
+for example, in the shimmer folder inside the config folder  
 
 ## Open
 
