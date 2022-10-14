@@ -1,14 +1,17 @@
 # Auxiliary Screen
 
-the convenient screen for fast-making shimmer's configuration files
+the convenient screen for fast-making shimmer's configuration files  
 
-***
 
-##Notice
+## Notice
 
 this screen is just for convenience, all the stuff will be cleared  
 you need to add the exported for places where shimmer can read  
 for example, in the shimmer folder inside the config folder  
+
+_**add a colored light for a block that is not a light source itself is not stable!!!**_  
+_**add a colored light for a block that is not a light source itself is not stable!!!**_  
+_**add a colored light for a block that is not a light source itself is not stable!!!**_  
 
 ## Open
 
@@ -34,7 +37,13 @@ the right-up corner pure color block is the preview for you to confirm the color
 ***
 
 1. the apply button will refresh all shimmer's config and apply the content you added by this screen
-2. the add button will add field according your current input (for example, input text,color picker,radius,mode)
-3. the export button will set your clipboard by all the stuffs your added
-4. the clear button will clear all the stuffs your added by this screen
+2. the add button will add a field according to your current input (for example, input text, color picker, radius,mode)
+3. the export button will set your clipboard by all the stuffs you added
+4. the clear button will clear all the stuff your added to this screen
+
+## Example GIF
+
+some color is not right due to the gif has color limit
+
+![thonk](https://user-images.githubusercontent.com/26162862/195899429-75fb0db4-a919-4a4b-bb0d-b7bb4c8b7222.gif)
 
