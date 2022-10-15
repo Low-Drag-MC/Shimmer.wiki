@@ -23,8 +23,8 @@ enter the command **/shimmer auxiliary_screen**
 
 This screen has totally six components
 
-1. the input text component is for content input with the functions of moving candidates up and down and competition by tab  
-2. the color pick is based on HSB color space, you can right-click to switch mode between H, S, and B  
+1. the input text component is for content input with the functions of _**moving candidates up and down and competition by tab**_  
+2. the color pick is based on HSB color space, you can _**right-click to switch mode between H, S, and B**_  
 the right-up corner pure color block is the preview for you to confirm the color you choose  
 3. the radius slide bar, drag it to change the radius parameter is the current mode support  
 4. the cycle mode switch button, supports all features supported by the shimmer  
@@ -38,12 +38,12 @@ the right-up corner pure color block is the preview for you to confirm the color
 
 1. the apply button will refresh all shimmer's config and apply the content you added by this screen
 2. the add button will add a field according to your current input (for example, input text, color picker, radius,mode)
-3. the export button will set your clipboard by all the stuffs you added
-4. the clear button will clear all the stuff your added to this screen
+3. the export button will set your clipboard by all the kinds of stuff you added
+4. the clear button will clear all the stuff you're added to this screen
 
 ## Example GIF
 
-some color is not right due to the gif has color limit
+some color is not right due to the gif having a color limit
 
 ![thonk](https://user-images.githubusercontent.com/26162862/195899429-75fb0db4-a919-4a4b-bb0d-b7bb4c8b7222.gif)
 
