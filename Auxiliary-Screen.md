@@ -13,6 +13,8 @@ _**add a colored light for a block that is not a light source itself is not stab
 _**add a colored light for a block that is not a light source itself is not stable!!!**_  
 _**add a colored light for a block that is not a light source itself is not stable!!!**_  
 
+_**bloom is not appliable for transparent fluid like water**_
+
 ## Open
 
 enter the command **/shimmer auxiliary_screen**
