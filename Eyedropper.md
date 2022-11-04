@@ -8,9 +8,9 @@ enter the command **/shimmer eyedropper**
 
 ## Trig color save
 
-press the key binding (for default is **V**)
+Press the key binding (for default is **V**)
 
-# Example GIF
+## Example GIF
 
 ![thonk2](https://user-images.githubusercontent.com/26162862/199932496-056e548b-bfc6-4a46-bef3-d9843782d165.gif)
 
