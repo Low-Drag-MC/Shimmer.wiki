@@ -2,7 +2,7 @@
 
 the convenient tool to pick a color from the game
 
-## Open/Close
+## Enter/Exit
 
 enter the command **/shimmer eyedropper**
 
@@ -14,7 +14,7 @@ Press the key binding (for default is **V**)
 
 ![thonk2](https://user-images.githubusercontent.com/26162862/199932496-056e548b-bfc6-4a46-bef3-d9843782d165.gif)
 
-## Notice
+## Technical Detail 
 
 Eyedropper has two backend
 
