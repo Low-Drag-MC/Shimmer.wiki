@@ -7,12 +7,17 @@ All the effect will be disabled when optifine is installed , on forge , you can 
 Maven
 
 ```gradle
-maven {
-    url "https://maven.firstdarkdev.xyz/snapshots"
-}
+repositories{ //add our maven first
+    maven {
+        url "https://maven.firstdarkdev.xyz/snapshots"
+    }
+ }
 
 // Forge
-implementation fg.deobf("com.lowdragmc.shimmer:Shimmer-forge-1.18.2:{version}")
+implementation fg.deobf("com.lowdragmc.shimmer:Shimmer-forge:${minecraft_version}:${shimmer_version}")
 // Fabric
-implementation "com.lowdragmc.shimmer:Shimmer-fabric-1.18.2:{version}"
+modImplementation "com.lowdragmc.shimmer:Shimmer-fabric:${minecraft_version}:${shimmer_version}"
+
+//for architectury user, you can also just import shimmer's common jar in you common module
+modImplementation "com.lowdragmc.shimmer:Shimmer-common:${minecraft_version}:${shimmer_version}"
 ```
