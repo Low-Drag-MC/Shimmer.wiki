@@ -17,3 +17,7 @@ enable/disable colored light
 ## auxiliary_screen
 
 see [Auxiliary Screen Page](https://github.com/Low-Drag-MC/Shimmer/wiki/Auxiliary-Screen)
+
+## dumpLightBlockStates 
+
+dump all block whose light emission is greater than 0
