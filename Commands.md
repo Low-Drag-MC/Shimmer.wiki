@@ -21,3 +21,7 @@ see [Auxiliary Screen Page](https://github.com/Low-Drag-MC/Shimmer/wiki/Auxiliar
 ## dumpLightBlockStates 
 
 dump all block whose light emission is greater than 0
+
+## eyedropper
+
+see [Eyedropper Page](https://github.com/Low-Drag-MC/Shimmer/wiki/Eyedropper)
