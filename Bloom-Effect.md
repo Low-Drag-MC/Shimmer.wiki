@@ -91,16 +91,28 @@ There are four ways to add bloom for a model:
 For blocks, make your quad's tintIndex smaller than -100 or use the texturespirit with a shimmer mcmeta.
 
 You can do this when you need to add bloom effects to render `Entity`, `BlockEntityRenderer`, and `Particle`:
+// for particle bloom effect
+`PostProcessing.BLOOM_UNREAL.postParticle(new BlockParticleOption(ParticleTypes.BLOCK_MARKER, blockstate), 1, 1, 1, 1, 1, 1);`
+
 ```java
-// a MultiBufferSource for entity or BlockEntityRenderer
+// a MultiBufferSource for entity or BlockEntityRenderer , anything rendered in the lambda will be bloomed
 PoseStack finalStack = RenderUtils.copyPoseStack(pPoseStack); // we provide a way to copy the poststack
-PostProcessing.BLOOM_UNITY.postEntity(bufferSource -> { 
-    VertexConsumer consumer = bufferSource.getBuffer(RenderType.cutout());
+PostProcessing.BLOOM_UNITY.postEntityForce(bufferSource -> {  //must use the bufferSource provided by us
+    VertexConsumer consumer = bufferSource.getBuffer(RenderType.cutout()); //must use the bufferSource provided by us
     renderModel(consumer, finalStack, blockstate, level, blockpos, finalLight);
 });
-
-// for particle bloom effect
-PostProcessing.BLOOM_UNREAL.postParticle(new BlockParticleOption(ParticleTypes.BLOCK_MARKER, blockstate), 1, 1, 1, 1, 1, 1);
 ```
+
+```java
+// a MultiBufferSource for entity or BlockEntityRenderer , render during this will support texture/tindex bloom setting  
+PoseStack finalStack = RenderUtils.copyPoseStack(pPoseStack); // we provide a way to copy the poststack
+PostProcessing.BLOOM_UNITY.postEntity(bufferSource -> {  //must use the bufferSource provided by us
+    VertexConsumer consumer = bufferSource.getBuffer(RenderType.cutout()); //must use the bufferSource provided by us
+    renderModel(consumer, finalStack, blockstate, level, blockpos, finalLight);
+});
+```
+
+you can also call `PostProcessing#forceBloomBlock(Runnable)` and `PostProcessing.forceBloomFluid(Runnable)` in `postEntity` to force bloom some block  
+also, `PostProcessing#setupBloom(BlockState blockState, FluidState fluidState)` this is the setting query version of `forceBloomBlock/Fluid`
 
 
