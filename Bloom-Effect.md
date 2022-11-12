@@ -115,9 +115,9 @@ PostProcessing.BLOOM_UNREAL.postEntity(bufferSource -> {  //must use the bufferS
 ```
 
 you can also call `PostProcessing#forceBloomBlock(Runnable)` and `PostProcessing.forceBloomFluid(Runnable)` in `postEntity` to force bloom some block  
-also, `PostProcessing#setupBloom(BlockState blockState, FluidState fluidState)` is the setting query version of `forceBloomBlock/Fluid`
-what's more, the BakedQuad will have a new field called isBloom added by shimmer via mixin, you can control that field
-for the filtered version, the render type you use should be supported by the shimmer, you can see them in the log when launching the game
+also, `PostProcessing#setupBloom(BlockState blockState, FluidState fluidState)` is the setting query version of `forceBloomBlock/Fluid`  
+what's more, the BakedQuad will have a new field called isBloom added by shimmer via mixin, you can control that field  
+for the filtered version, the render type you use should be supported by the shimmer, you can see them in the log when launching the game  
 
 after submitting all that you want to render, you need to call `PostProcessing.BLOOM_UNREAL.renderEntityPost` to do actual render stuff
 
