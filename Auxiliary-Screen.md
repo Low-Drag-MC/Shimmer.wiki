@@ -13,6 +13,8 @@ _**add a colored light for a block that is not a light source itself is not stab
 _**add a colored light for a block that is not a light source itself is not stable!!!**_  
 _**add a colored light for a block that is not a light source itself is not stable!!!**_  
 
+you can use **/shimmer dumpLightBlockStates** to dump all light source block
+
 _**bloom is not appliable for transparent fluid like water**_
 
 ## Open
