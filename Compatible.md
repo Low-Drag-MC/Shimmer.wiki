@@ -1,22 +1,30 @@
-# ModernUI ✅
+# Problem
+
+## ModernUI ✅
 
 uniform buffer object binding conflict can be configured via config
 
-# Flywheel ✅
+## Flywheel ✅
 
 Flywheel uses their custom shader, so their blocks will not be affected by colored Light currently
 
-# Sodium/rubidium ✅ 
+## Sodium/rubidium ✅ 
 full support
 
-# Iris/Oculus ⚠️ 
+## Iris/Oculus ⚠️ 
 colored light is not supported when the shader is enabled, need shader dev to change their shader
 
-# DashLoader ✅
+## DashLoader ✅
 
 Shimmer has a built-in system for fast reload shaders, with DashLoader this is disabled
 
-# Optifine ❌
+## Optifine ❌
 
-Optifine is not open source, and can't find an easy way to be installed in the development environment
+Optifine is not open source
+can't find a way to be installed in the development environment
 
+# Mods support shimmer
+
+## MadParticle
+
+## Lighting Wand
