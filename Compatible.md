@@ -8,11 +8,12 @@ uniform buffer object binding conflict can be configured via config
 
 Flywheel uses their custom shader, so their blocks will not be affected by colored Light currently
 
-## Sodium/rubidium ✅ 
+## Sodium/Rubidium ✅ 
 full support
 
 ## Iris/Oculus ⚠️ 
-colored light is not supported when the shader is enabled, need shader dev to change their shader
+colored light is not supported when the shader is enabled usually  
+Shader dev can choose to change their code to support this
 
 ## DashLoader ✅
 
