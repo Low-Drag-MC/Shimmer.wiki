@@ -37,7 +37,7 @@ you can see the build-in file for reference https://github.com/Low-Drag-MC/Shimm
 ```
 
 the key is the name and the value indicates the color  
-the color begins with a # char is hexadecimal  
+the color begins with a # char is hexadecimal formated in #RRGGBBAA
 
 when you need to reference it, you must use styles like #color_name, for example
 
