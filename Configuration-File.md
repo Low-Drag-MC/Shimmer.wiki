@@ -10,6 +10,11 @@ the config file now has three places.
 2. the file located at **assets/shimmer/shimmer.json** in any resource packs you loaded  
 3. any .json files under the .minecraft/config/shimmer folder
 
+## Notice
+
+If your configuration does not work, please check the log first  
+Please use any code editor like vscode or online website like [this](https://jsonlint.com/) to check your JSON syntax
+
 ## Fields
 
 you can see the build-in file for reference https://github.com/Low-Drag-MC/Shimmer/blob/main/Common/src/main/resources/assets/shimmer/shimmer.json
