@@ -1,14 +1,14 @@
 ![Coloured lights](https://user-images.githubusercontent.com/18493855/170466919-65ca5b39-7397-45f9-99ed-c9a8d72cec70.png)
 ![water](https://user-images.githubusercontent.com/18493855/170658308-586e8e31-454a-457e-9347-a6dc1b6e8f7d.png)
 
-_Do you wannt a coloured light, want smooth lighting, render thousands of lights with good performance? Add your own point lights!_
+_Do you want a colored light, want smooth lighting and render thousands of lights with good performance? Add your own point lights!_
 
 ***
 
 ### **How to use**
 
 For non-modders, you can add lighting to your blocks via configuration files. All lights will be compiled in the chunk info while such blocks placed.
-There is a `shimmer.json` file under the `./config` folder:
+
 ```json
 {
   "LightBlock": [
@@ -37,11 +37,11 @@ There is a `shimmer.json` file under the `./config` folder:
 You can use it to add blocks that emit colored light, light color, and light radius. Isn't that easy?
 
 **NOTE:** Very not recommended add lights for blocks (e.g. grass block) / fluids (e.g. water, lava) generated in large numbers in the world.
-Because in order to ensure good performance on any graphics card, we limited the lights count to 2048, and any lights more that that will not be rendered.
+Because in order to ensure good performance on any graphics card, we limited the lights count to 2048, and any lights more that will not be rendered.
 
 ***
 ### **Java Addon**
-When you need more advanced lights, for example: you want different blockstates to emit different light, or you want to add moving light such as add a light for an entity, etc. You can do this through the Java API.
+When you need more advanced lights, for example you want different blockstates to emit different light, or you want to add moving light such as adding light for an entity, etc. You can do this through the Java API.
 
 **BlockState Predicate**:
 
@@ -73,7 +73,7 @@ public void clientSetup(FMLClientSetupEvent e) {
 
 **Create a Light Source:**
 
-A more flexible approach is to create a light source and manage and maintain it yourself. You could modify its coloured, radius, position, and lifescycle at any time.
+A more flexible approach is to create a light source and manage and maintain it yourself. You could modify its color, radius, position, and life cycle at any time.
 
 `LightManager.INSTANCE.addLight`
 
@@ -92,7 +92,7 @@ public ColorPointLight addLight(Vector3f pos, int color, float radius);
 ```
 
 When you modify light's attributes, you have to call `ColorPointLight.update()` to update it. Call ``ColorPointLight.remove()` to remove a light source.  
-There is still an field called `enable` in the return type `ColorPointLight` , no need to call `update` after change the field  
+There is still a field called `enable` in the return type `ColorPointLight`, no need to call `update` after changing the field  
 
 **Note: Modder should always manage their lights carefully. Make sure to remove useless lights!!!!**
 
@@ -104,7 +104,7 @@ There is still an field called `enable` in the return type `ColorPointLight` , n
 
 ### **How to use**
 
-For non-modders, you can add item dynamic light to your item via configuration files. .
+For non-modders, you can add item dynamic light to your item via configuration files.
 There is a `shimmer.json` file under the `./config` folder:
 ```json
 {
@@ -125,8 +125,8 @@ There is a `shimmer.json` file under the `./config` folder:
 
 ***
 ### **Java Addon**
-When you need more advanced lights, for example: you want to make an item which has enable/disable state. etc. You can do this through the Java API.
-what's more , you can make your light radius effected by the stack count
+When you need more advanced lights, for example, you want to make an item that has to enable/disable state. etc. You can do this through the Java API.
+what's more, you can make your light radius affected by the stack count
 
 **BlockState Predicate**:
 
@@ -171,8 +171,8 @@ public ColorPointLight addPlayerItemLight(Vector3f pos, int color, float radius,
 ```
 
 Call `ColorPointLight.remove()` to remove a light source.  
-There is an field called `enable` in the return type `ColorPointLight` , no need to call `update` after changing the field  
-The uv field is not apply to this situation
+There is a field called `enable` in the return type `ColorPointLight`, no need to call `update` after changing the field  
+The uv field is not applied to this situation
 
 **Note: Modder should always manage their lights carefully. Make sure to remove useless lights!!!!**
 
