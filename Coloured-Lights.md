@@ -104,8 +104,8 @@ There is still a field called `enable` in the return type `ColorPointLight`, no 
 
 ### **How to use**
 
-For non-modders, you can add item dynamic light to your item via configuration files.
-There is a `shimmer.json` file under the `./config` folder:
+For non-modders, you can add item dynamic light to your item via configuration files.  
+
 ```json
 {
   "LightItem": [
