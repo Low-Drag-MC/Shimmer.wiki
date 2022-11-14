@@ -43,6 +43,7 @@ when you need to reference it, you must use styles like #color_name, for example
       "color": "#yellow",
       "radius": 7
     }
+  ]
 }
 ```
 
