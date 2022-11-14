@@ -60,7 +60,8 @@ when you need to reference it, you must use styles like #color_name, for example
 }
 ```
 
-this controls whether this file will be loaded or not
+this controls whether this file will be loaded or not  
+by default, this is true if you do not set this field
 
 ### Bloom
 
