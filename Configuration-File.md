@@ -4,11 +4,12 @@ The file used to describe Colored Light and Bloom setting
 
 ## Place
 
-the config file now has three places.
+the config file now has four places.
 
 1. the built-in file is located at **assets/shimmer/shimmer.json** in the mod jar, which is used for default settings  
 2. the file located at **assets/shimmer/shimmer.json** in any resource packs you loaded  
 3. any .json files under the .minecraft/config/shimmer folder
+4. for modders, you can use shimmer's Event to submit config files, see source files under [this package](https://github.com/Low-Drag-MC/Shimmer/tree/main/Common/src/main/java/com/lowdragmc/shimmer/event)
 
 ## Notice
 
