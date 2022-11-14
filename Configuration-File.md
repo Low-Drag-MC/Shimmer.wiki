@@ -33,7 +33,18 @@ you can see the build-in file for reference https://github.com/Low-Drag-MC/Shimm
 the key is the name and the value indicates the color  
 the color begins with a # char is hexadecimal  
 
-when you need to reference it, you must use styles like #color_name
+when you need to reference it, you must use styles like #color_name, for example
+
+```json
+{
+  "LightBlock": [
+    {
+      "block": "minecraft:sea_lantern",
+      "color": "#yellow",
+      "radius": 7
+    }
+}
+```
 
 ### Enable
 
