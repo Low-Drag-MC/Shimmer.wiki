@@ -11,7 +11,7 @@ You could add your models with the bloom effect.
 For non-modders, you can add resourcepacks to make the model bloom.
 There are four ways to add bloom to a model:
 
-1. Add bloom effects for specific blocks and fluids directly in the `config/shimmer.json`.
+1. Add bloom effects for specific blocks and fluids directly in the config file
 ```json
 {
     "Bloom": [
