@@ -1,6 +1,3 @@
-
-
-
 # What's this?
 This is a guide for shader dev who want to make shader packs to work compatilble with shimmer  
 also, this will mention some principle about how shimmer works
@@ -125,6 +122,9 @@ under vanilla and sodium
 ![under simper test shader pack](https://user-images.githubusercontent.com/26162862/257495774-37b945de-a997-41fe-8ff9-7f322e546139.png)
 under simple test shader pack  
 though the visual effect is not good, we can find that all vertex should be blom is tinted red, as the code writes
+
+![BSL compatiblity Example}(W5DLQQDM3{SR@_]D]7.png…]()
+its an example like how to make BSL compatible with shimmer.
 
 ### Also
 
