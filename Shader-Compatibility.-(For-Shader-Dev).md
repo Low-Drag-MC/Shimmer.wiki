@@ -1,6 +1,6 @@
 # What's this?
 This is a guide for shader dev who wants to make shader packs work compatible with shimmer  
-also, this will mention some principles about how shimmer works
+also, this will mention some principles about how shimmer works  
 Please note that all this is not the final docs, and please don't treat this as a formal version  
 **All is still alpha**
 
