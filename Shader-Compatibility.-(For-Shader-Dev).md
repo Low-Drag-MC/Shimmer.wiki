@@ -123,14 +123,18 @@ under vanilla and sodium
 under simple test shader pack  
 though the visual effect is not good, we can find that all vertex should be blom is tinted red, as the code writes
 
-![BSL compatiblity Example}(W5DLQQDM3{SR@_]D]7.png…]()
-its an example like how to make BSL compatible with shimmer.
-
 ### Also
 
 the code example code is not so perfect, just a principle show.
 For example we can try to use some build in glsl functiont to avoid if statemanet for better performance.
 And if you just write code like my way. Please note that, in vsh we set `100.0 `but in fsh we check `> 99.0` this is import, don't use `== 100`
+
+### BSL Bloom Example
+its an example like how to make BSL compatible with shimmer.
+
+<img width="795" alt="XHA}(W5DLQQDM3{SR@_ D 7" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/b9cd01f4-4ac8-4982-8227-8f718d03dcde">
+
+***
 
 ## Colored light
 this is more complex， first of all, we need to use [ShaderStorageBufferObject](https://www.khronos.org/opengl/wiki/Shader_Storage_Buffer_Object)  
