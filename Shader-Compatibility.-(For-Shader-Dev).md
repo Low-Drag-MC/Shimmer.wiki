@@ -132,7 +132,7 @@ And if you just write code like my way. Please note that, in vsh we set `100.0 `
 ### BSL Bloom Example
 its an example like how to make BSL compatible with shimmer.
 
-<img width="795" alt="XHA}(W5DLQQDM3{SR@_ D 7" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/b9cd01f4-4ac8-4982-8227-8f718d03dcde">
+<img width="795" alt="XHA}(W5DLQQDM3{SR@_ D 7" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/25e65ac7-ddb3-4309-834d-674bf91b20d4">
 
 ***
 
