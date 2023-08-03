@@ -7,7 +7,7 @@ All the example is just intended for feasible test and is far from perfect
 
 ## License
 
-BSL use ARR License, so even if you modified the source code yourself, don't distribute it
+BSL use ARR License, so even if you modified the source code yourself, **don't distribute it**
 
 ## Block/Fluid Bloom
 
