@@ -67,3 +67,4 @@ layout (std140, binding = 1) buffer EnvBuffer {
 	gl_FragData[0].rgb *= lightColor;
 ```
 <img width="1280" alt="_8{K$LHMAAAM4QZB%7265R" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/eac451dd-27c2-4875-931a-4fe870f2cf4a">
+<img width="1280" alt="}R7K2MLIVJTNGX5CUB2L$1" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/e586f407-68df-4961-9e12-b343b3202bd9">
