@@ -195,11 +195,13 @@ layout (std140, binding = 1) buffer EnvBuffer {
 ```
 
 ### Example
+![image](https://github.com/Low-Drag-MC/Shimmer/assets/26162862/7b02d568-7f81-4e5e-9625-bacd54ddedf5)
+SSBO bind
 
-![image](https://user-images.githubusercontent.com/26162862/257500454-07f4b8c0-d35f-42b2-a5eb-8929427d90e6.png)
+![image](https://github.com/Low-Drag-MC/Shimmer/assets/26162862/41241cf6-35bc-48da-a581-ff5f91090744)
 SSBO env info
 
-![image](https://user-images.githubusercontent.com/26162862/257500628-64c50b36-bd4c-4772-9ef8-268f3c8af9b1.png)
+![image](https://github.com/Low-Drag-MC/Shimmer/assets/26162862/5db1f6bd-667a-47ac-8086-668b004a374c)
 SSBO lights info
 
 
