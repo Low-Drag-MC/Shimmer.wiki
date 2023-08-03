@@ -76,4 +76,7 @@ layout (std140, binding = 1) buffer EnvBuffer {
 
 ## Showcase
 
+https://github.com/Low-Drag-MC/Shimmer/assets/26162862/9b74dd79-01c6-4c05-b776-31e779cbd1b8
+
+
 https://github.com/Low-Drag-MC/Shimmer/assets/26162862/4629bde4-4430-4330-acaf-53b93ed1100f
