@@ -3,9 +3,9 @@
 All stuff in this article is hacky way, just for people to have a try, and for shader dev a not good but can work example  
 All the example is just intended for feasible test and is far from perfect  
 
-## BSL_v8.2.04
+# BSL_v8.2.04
 
-### Block/Fluid Bloom
+## Block/Fluid Bloom
 
 edit file `BSL_v8.2.04/shaders/program/gbuffers_terrain.glsl`
 ![image](https://github.com/Low-Drag-MC/Shimmer/assets/26162862/2e550ffc-3d6e-4295-a0af-ebd9010c5632)
@@ -13,7 +13,7 @@ edit file `BSL_v8.2.04/shaders/program/gbuffers_terrain.glsl`
 if((int(gl_MultiTexCoord1.x) & 0x100) != 0) { mat = 3.0; }
 ```
 
-### Colored Light  
+## Colored Light  
 
 edit file `shaders.properties`   
 add the following stuff at the end of that file
