@@ -141,7 +141,15 @@ this is a hacky way, just for people who want to have a try on some shaderpacks
 ***
 
 ## Colored light
-this is more complex， first of all, we need to use [ShaderStorageBufferObject](https://www.khronos.org/opengl/wiki/Shader_Storage_Buffer_Object)  
+this is more complex， first of all, we need to use [ShaderStorageBufferObject](https://www.khronos.org/opengl/wiki/Shader_Storage_Buffer_Object) 
+
+### Note  
+
+some shaderpacks may still use `#version 120` for compatibility，if you don't want to change to `#version 150` and above  
+you can use syntax like this `#extension GL_ARB_shader_storage_buffer_object : require`, this will help you
+
+### shaders.properties
+ 
 in the `shaders.properties` file, we need to write things like this
 ```
 iris.features.required = ssbo
