@@ -52,7 +52,7 @@ layout (std140, binding = 1) buffer EnvBuffer {
 ```
 ![image](https://github.com/Low-Drag-MC/Shimmer/assets/26162862/f5b4c9b6-d172-4bcb-8a11-4e4cfeebe537)
 
-```
+```glsl
 	vec4 cameraBsaedWorldPos = gbufferModelViewInverse * viewPos;
 	vec3 actualWorldBase = cameraBsaedWorldPos.xyz + camPos;
 
@@ -62,7 +62,7 @@ layout (std140, binding = 1) buffer EnvBuffer {
 		for (int i = 0; i< uvLightCout + nouvLightCout ; i++) {
 			Light l = lights[i];
 			float intensity = smoothstep(0.,1.,1. - distance(l.position,actualWorldBase) / l.radius);
-			lightColor += l.color.rgb * l.color.a * intensity * vec3(1.5);
+			lightColor += l.color.rgb * l.color.a * intensity * vec3(1.5/*modify this for intensity change*//);
 		}
 		gl_FragData[0].rgb *= lightColor;
 	}
