@@ -5,6 +5,10 @@ All the example is just intended for feasible test and is far from perfect
 
 # BSL_v8.2.04
 
+## License
+
+BSL use ARR License, so even if you modified the source code yourself, don't distribute it
+
 ## Block/Fluid Bloom
 
 edit file `BSL_v8.2.04/shaders/program/gbuffers_terrain.glsl`
