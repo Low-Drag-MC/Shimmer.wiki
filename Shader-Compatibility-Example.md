@@ -73,3 +73,7 @@ layout (std140, binding = 1) buffer EnvBuffer {
 <img width="1280" alt="_8{K$LHMAAAM4QZB%7265R" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/eac451dd-27c2-4875-931a-4fe870f2cf4a">
 <img width="1280" alt="}R7K2MLIVJTNGX5CUB2L$1" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/e586f407-68df-4961-9e12-b343b3202bd9">
 <img width="1280" alt="Y`B{}10965%6OJ$H7IKWT M" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/d3c0d20f-8bb3-4412-bdee-5211f0413b81">
+
+## Showcase
+
+https://github.com/Low-Drag-MC/Shimmer/assets/26162862/4629bde4-4430-4330-acaf-53b93ed1100f
