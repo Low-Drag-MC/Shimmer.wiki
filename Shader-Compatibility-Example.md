@@ -57,14 +57,13 @@ layout (std140, binding = 1) buffer EnvBuffer {
 	vec3 actualWorldBase = cameraBsaedWorldPos.xyz + camPos;
 
 	vec3 lightColor = vec3(1.0);
-	int lightCount = uvLightCout + nouvLightCout;
-	if (lightCount < 100) {
-		for (int i = 0; i< uvLightCout + nouvLightCout ; i++) {
-			Light l = lights[i];
-			float intensity = smoothstep(0.,1.,1. - distance(l.position,actualWorldBase) / l.radius);
-			lightColor += l.color.rgb * l.color.a * intensity * vec3(1.5/*modify this for intensity change*//);
-		}
-		gl_FragData[0].rgb *= lightColor;
+	int lightCount = min(uvLightCout + nouvLightCout, 2048);
+	
+	for (int i = 0; i< uvLightCout + nouvLightCout ; i++) {
+		Light l = lights[i];
+		float intensity = smoothstep(0.,1.,1. - distance(l.position,actualWorldBase) / l.radius);
+		lightColor += l.color.rgb * l.color.a * intensity * vec3(1.5/*modify this for intensity change*//);
 	}
+	gl_FragData[0].rgb *= lightColor;
 ```
 <img width="1280" alt="_8{K$LHMAAAM4QZB%7265R" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/eac451dd-27c2-4875-931a-4fe870f2cf4a">
