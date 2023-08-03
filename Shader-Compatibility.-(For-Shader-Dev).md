@@ -132,14 +132,6 @@ the code example code is not so perfect, just a principle show.
 For example, we can try to use some built-in glsl functions to avoid the if statement for better performance.
 And if you just write code my way. Please note that in vsh we set `100.0 `but in fsh we check `> 99.0` this is import, don't use `== 100`
 
-### BSL Bloom Example
-its an example of how to make BSL compatible with shimmer, just add that line to the file  
-this is a hacky way, just for people who want to have a try on some shaderpacks
-
-<img width="795" alt="XHA}(W5DLQQDM3{SR@_ D 7" src="https://github.com/Low-Drag-MC/Shimmer/assets/18493855/25e65ac7-ddb3-4309-834d-674bf91b20d4">
-
-***
-
 ## Colored light
 this is more complex， first of all, we need to use [ShaderStorageBufferObject](https://www.khronos.org/opengl/wiki/Shader_Storage_Buffer_Object) 
 
