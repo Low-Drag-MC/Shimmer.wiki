@@ -1,3 +1,15 @@
+# Explanation  
+
+this article lists some of the compatible relationships with shimmer  
+when you see ✅, this means, shimmer will try to make shimmer compatible with them  
+please note that compatibility for sodium/rubidium and iris/oculus may break as the update of them  
+please make sure, always use the latest version if not in the table below  
+
+| shimmer       | sodium         | iris            | rubidium | oculus     |
+|---------------|----------------|-----------------|----------|------------|
+| 1.20.1-0.1.20 | mc1.20-0.4.10  | iris:1.6.4+1.20 | 0.6.5    | 1.20-1.6.4 |
+| 1.20.1-0.1.19 | mc1.20.1-0.5.0 | 1.6.5+1.20.1    | 0.7.0a   | 1.20-1.6.4 |
+
 # Problem
 
 ## ModernUI ✅
