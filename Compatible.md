@@ -13,7 +13,9 @@ full support
 
 ## Iris/Oculus ⚠️ 
 colored light is not supported when the shader is enabled usually  
-Shader dev can choose to change their code to support this
+Shader dev can choose to change their code to support this  
+see [guide](https://github.com/Low-Drag-MC/Shimmer/wiki/Shader-Compatibility.-(For-Shader-Dev)) for shader dev  
+see [example](https://github.com/Low-Drag-MC/Shimmer/wiki/Shader-Compatibility-Example) for shader dev and player
 
 ## DashLoader ✅
 
