@@ -66,7 +66,7 @@ layout (std140, binding = 1) buffer EnvBuffer {
 	for (int i = 0; i< uvLightCout + nouvLightCout ; i++) {
 		Light l = lights[i];
 		float intensity = smoothstep(0.,1.,1. - distance(l.position,actualWorldBase) / l.radius);
-		lightColor += l.color.rgb * l.color.a * intensity * vec3(1.5/*modify this for intensity change*//);
+		lightColor += l.color.rgb * l.color.a * intensity * vec3(1.5/*modify this for intensity change*/);
 	}
 	gl_FragData[0].rgb *= lightColor;
 ```
